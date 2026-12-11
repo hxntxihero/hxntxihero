@@ -11,7 +11,7 @@
 
 <p>I build things that look good and run fast.</p>
 
-<p><a href="https://hxntxihero.lol">Website</a>&emsp;·&emsp;<a href="https://discord.gg/26Q3FctXsu">Discord</a>&emsp;·&emsp;<a href="https://t.me/hxntxihero">Telegram</a></p>
+<p><a href="https://discord.gg/26Q3FctXsu">Discord</a>&emsp;·&emsp;<a href="https://t.me/hxntxihero">Telegram</a></p>
 
 <h3>Alexis Modern – Revamped</h3>
 
@@ -36,11 +36,6 @@
 <p>
   <a href="https://github.com/hxntxihero/HWP-Calculator"><b>HWP-Calculator</b></a><br>
   HWBOT Hardware Points for any benchmark, on Windows.
-</p>
-
-<p>
-  <a href="https://hxntxihero.lol"><b>hxntxihero.lol</b></a><br>
-  My website. Still in progress.
 </p>
 
 <h3>Tools</h3>
