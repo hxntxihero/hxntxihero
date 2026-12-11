@@ -35,7 +35,7 @@
 
 <p>
   <a href="https://github.com/hxntxihero/HWP-Calculator"><b>HWP-Calculator</b></a><br>
-  A calculator written in C#.
+  HWBOT Hardware Points for any benchmark, on Windows.
 </p>
 
 <p>
