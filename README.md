@@ -1,49 +1,57 @@
 <div align="center">
 
-# **hxntxihero**
-<img width="1920" height="768" alt="XvXGCmHaxu4" src="https://github.com/user-attachments/assets/889e7caa-ce9b-4f66-8962-49307c40156a" />
+<br>
 
-**student & developer**
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.png">
+  <img src="assets/logo-dark.png" alt="hxntxihero!" width="400">
+</picture>
 
-*building digital experiences with a focus on aesthetics and performance.*
+<h3>Student and developer.</h3>
 
----
+<p>I build things that look good and run fast.</p>
 
-### / projects
-*my website - work in progress. still WIP.*
+<p><a href="https://hxntxihero.lol">Website</a>&emsp;·&emsp;<a href="https://discord.gg/26Q3FctXsu">Discord</a>&emsp;·&emsp;<a href="https://t.me/hxntxihero">Telegram</a></p>
 
----
+<h3>Alexis Modern – Revamped</h3>
 
-### / technical stack
+<p>Discord in frosted glass. Dark and light.</p>
 
-<br />
+<a href="https://github.com/hxntxihero/Alexis-Modern-Theme-Revamped">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/theme-light.webp">
+    <img src="assets/theme-dark.webp" alt="Alexis Modern – Revamped: the voice and Spotify dock beside a profile card" width="100%">
+  </picture>
+</a>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TS" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next" />
-  <img src="https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/CSharp-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<p><a href="https://github.com/hxntxihero/Alexis-Modern-Theme-Revamped">View the theme ›</a></p>
+
+<h3>More work</h3>
+
+<p>
+  <a href="https://github.com/hxntxihero/minibin-switcher"><b>minibin-switcher</b></a><br>
+  MiniBin icons that follow your Windows 10 or 11 theme.
 </p>
 
-`Next.js` • `Framer Motion` • `Tailwind CSS` • `Unity Engine`
+<p>
+  <a href="https://github.com/hxntxihero/HWP-Calculator"><b>HWP-Calculator</b></a><br>
+  A calculator written in C#.
+</p>
 
----
+<p>
+  <a href="https://hxntxihero.lol"><b>hxntxihero.lol</b></a><br>
+  My website. Still in progress.
+</p>
 
-### / identity
-Current focus: **finishing my ahh website**
+<h3>Tools</h3>
 
-**interests:**
-website, windows customization, software creation
+<p>TypeScript · React · Next.js · Tailwind CSS · Framer Motion<br>C# · Unity · Python</p>
 
-**languages:**
-japanese (learning) • english (Mastering)
-kazakh & russian (Native)
+<h3>About</h3>
 
----
+<p>Into websites, Windows customization and making software.<br>
+Kazakh and Russian natively, English getting sharper, Japanese in progress.</p>
 
-### / Reach me
-[Discord](https://discord.gg/26Q3FctXsu) • [Website](https://hxntxihero.lol)
+<br>
 
 </div>
